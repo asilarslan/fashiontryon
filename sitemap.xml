@@ -2,1057 +2,1447 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fashiontryon.app/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/size-converter/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/size-converter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/groessenrechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/conversor-de-tallas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/convertisseur-tailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/beden-donusturme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/size-converter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/groessenrechner/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/size-converter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/groessenrechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/conversor-de-tallas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/convertisseur-tailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/beden-donusturme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/size-converter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/conversor-de-tallas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/size-converter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/groessenrechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/conversor-de-tallas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/convertisseur-tailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/beden-donusturme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/size-converter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/convertisseur-tailles/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/size-converter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/groessenrechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/conversor-de-tallas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/convertisseur-tailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/beden-donusturme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/size-converter/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/beden-donusturme/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/size-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/groessenrechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/conversor-de-tallas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/convertisseur-tailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/beden-donusturme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/size-converter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on-photo-check/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on-photo-check/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/foto-check/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/revisar-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/verifier-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/fotograf-kontrolu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on-photo-check/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/foto-check/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on-photo-check/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/foto-check/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/revisar-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/verifier-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/fotograf-kontrolu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on-photo-check/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/revisar-foto/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on-photo-check/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/foto-check/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/revisar-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/verifier-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/fotograf-kontrolu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on-photo-check/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/verifier-photo/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on-photo-check/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/foto-check/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/revisar-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/verifier-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/fotograf-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on-photo-check/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/fotograf-kontrolu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on-photo-check/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/foto-check/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/revisar-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/verifier-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/fotograf-kontrolu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on-photo-check/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/dresses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/dresses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/kleider/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/elbise/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/dresses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/shirts-blouses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hemden-blusen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisas-blusas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/chemises-chemisiers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/jackets-coats/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/jackets-coats/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/jacken-maentel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/chaquetas-abrigos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/vestes-manteaux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/ceket-mont/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/jackets-coats/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/pants-jeans/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/pants-jeans/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hosen-jeans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/pantalones-vaqueros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pantalons-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/pants-jeans/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/skirts/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/skirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/roecke/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/faldas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/jupes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/etek/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/skirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/knitwear/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/knitwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/pullover-strick/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/jerseis-punto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pulls-mailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/kazak-triko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/knitwear/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/tops-tshirts/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/tops-t-shirts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisetas-tops/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/tisort-ust/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/try-on/suits-blazers/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/suits-blazers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/anzuege-blazer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/trajes-americanas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/costumes-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/suits-blazers/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/wedding-guest/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/wedding-guest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/hochzeitsgast/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/invitada-boda/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/invitee-mariage/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/dugun-davetlisi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/wedding-guest/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/job-interview/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/job-interview/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/vorstellungsgespraech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/entrevista-de-trabajo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/entretien-embauche/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/is-gorusmesi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/job-interview/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/date-night/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/date-night/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/date/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/cita/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/randevu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/date-night/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/city-vacation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/city-vacation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/staedtereise/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/viaje-ciudad/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/city-break-vacances-ville/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/sehir-tatili/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/city-vacation/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/business-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/business-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/party/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fiesta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-soiree/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/parti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/party/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/outfits/weekend-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/weekend-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/wochenende-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fin-de-semana/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/hafta-sonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/weekend-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/how-virtual-try-on-works/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-funciona-probador-virtual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/shop-online-smarter/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/weniger-retouren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/comprar-ropa-online/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/how-to-measure-yourself/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/koerpermasse-messen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-tomarse-medidas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/prendre-ses-mensurations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/dress-silhouettes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/kleiderschnitte/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/tipos-de-vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/coupes-de-robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/elbise-modelleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/guides/mens-virtual-try-on/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/probador-virtual-hombre/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/essayage-virtuel-homme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/kleider/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/dresses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/kleider/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/elbise/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/dresses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/hemden-blusen/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hemden-blusen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisas-blusas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/chemises-chemisiers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/jacken-maentel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/jackets-coats/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/jacken-maentel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/chaquetas-abrigos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/vestes-manteaux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/ceket-mont/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/jackets-coats/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/hosen-jeans/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/pants-jeans/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hosen-jeans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/pantalones-vaqueros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pantalons-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/pants-jeans/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/roecke/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/skirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/roecke/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/faldas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/jupes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/etek/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/skirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/pullover-strick/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/knitwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/pullover-strick/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/jerseis-punto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pulls-mailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/kazak-triko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/knitwear/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/tops-t-shirts/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/tops-t-shirts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisetas-tops/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/tisort-ust/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/anprobieren/anzuege-blazer/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/suits-blazers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/anzuege-blazer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/trajes-americanas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/costumes-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/suits-blazers/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/hochzeitsgast/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/wedding-guest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/hochzeitsgast/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/invitada-boda/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/invitee-mariage/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/dugun-davetlisi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/wedding-guest/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/vorstellungsgespraech/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/job-interview/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/vorstellungsgespraech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/entrevista-de-trabajo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/entretien-embauche/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/is-gorusmesi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/job-interview/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/date/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/date-night/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/date/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/cita/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/randevu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/date-night/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/staedtereise/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/city-vacation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/staedtereise/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/viaje-ciudad/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/city-break-vacances-ville/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/sehir-tatili/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/city-vacation/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/business-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/business-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/party/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fiesta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-soiree/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/parti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/party/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/outfits/wochenende-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/weekend-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/wochenende-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fin-de-semana/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/hafta-sonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/weekend-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-funciona-probador-virtual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/weniger-retouren/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/weniger-retouren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/comprar-ropa-online/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/koerpermasse-messen/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/koerpermasse-messen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-tomarse-medidas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/prendre-ses-mensurations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/kleiderschnitte/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/kleiderschnitte/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/tipos-de-vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/coupes-de-robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/elbise-modelleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/probador-virtual-hombre/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/essayage-virtuel-homme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/vestidos/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/dresses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/kleider/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/elbise/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/dresses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/camisas-blusas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hemden-blusen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisas-blusas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/chemises-chemisiers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/chaquetas-abrigos/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/jackets-coats/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/jacken-maentel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/chaquetas-abrigos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/vestes-manteaux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/ceket-mont/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/jackets-coats/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/pantalones-vaqueros/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/pants-jeans/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hosen-jeans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/pantalones-vaqueros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pantalons-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/pants-jeans/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/faldas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/skirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/roecke/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/faldas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/jupes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/etek/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/skirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/jerseis-punto/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/knitwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/pullover-strick/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/jerseis-punto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pulls-mailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/kazak-triko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/knitwear/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/camisetas-tops/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/tops-t-shirts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisetas-tops/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/tisort-ust/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/probar/trajes-americanas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/suits-blazers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/anzuege-blazer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/trajes-americanas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/costumes-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/suits-blazers/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/invitada-boda/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/wedding-guest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/hochzeitsgast/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/invitada-boda/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/invitee-mariage/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/dugun-davetlisi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/wedding-guest/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/entrevista-de-trabajo/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/job-interview/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/vorstellungsgespraech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/entrevista-de-trabajo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/entretien-embauche/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/is-gorusmesi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/job-interview/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/cita/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/date-night/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/date/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/cita/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/randevu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/date-night/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/viaje-ciudad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/city-vacation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/staedtereise/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/viaje-ciudad/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/city-break-vacances-ville/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/sehir-tatili/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/city-vacation/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/business-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/business-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/fiesta/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fiesta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-soiree/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/parti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/party/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/outfits/fin-de-semana/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/weekend-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/wochenende-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fin-de-semana/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/hafta-sonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/weekend-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/como-funciona-probador-virtual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-funciona-probador-virtual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/comprar-ropa-online/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/weniger-retouren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/comprar-ropa-online/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/como-tomarse-medidas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/koerpermasse-messen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-tomarse-medidas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/prendre-ses-mensurations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/tipos-de-vestidos/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/kleiderschnitte/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/tipos-de-vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/coupes-de-robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/elbise-modelleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/es/guias/probador-virtual-hombre/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/probador-virtual-hombre/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/essayage-virtuel-homme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/robes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/dresses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/kleider/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/elbise/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/dresses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/chemises-chemisiers/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hemden-blusen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisas-blusas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/chemises-chemisiers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/vestes-manteaux/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/jackets-coats/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/jacken-maentel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/chaquetas-abrigos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/vestes-manteaux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/ceket-mont/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/jackets-coats/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/pantalons-jeans/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/pants-jeans/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hosen-jeans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/pantalones-vaqueros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pantalons-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/pants-jeans/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/jupes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/skirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/roecke/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/faldas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/jupes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/etek/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/skirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/pulls-mailles/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/knitwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/pullover-strick/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/jerseis-punto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pulls-mailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/kazak-triko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/knitwear/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/tops-t-shirts/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/tops-t-shirts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisetas-tops/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/tisort-ust/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/essayer/costumes-blazers/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/suits-blazers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/anzuege-blazer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/trajes-americanas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/costumes-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/suits-blazers/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/invitee-mariage/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/wedding-guest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/hochzeitsgast/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/invitada-boda/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/invitee-mariage/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/dugun-davetlisi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/wedding-guest/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/entretien-embauche/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/job-interview/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/vorstellungsgespraech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/entrevista-de-trabajo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/entretien-embauche/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/is-gorusmesi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/job-interview/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/date-night/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/date/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/cita/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/randevu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/date-night/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/city-break-vacances-ville/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/city-vacation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/staedtereise/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/viaje-ciudad/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/city-break-vacances-ville/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/sehir-tatili/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/city-vacation/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/business-casual/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/business-casual/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/business-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/tenue-soiree/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/party/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fiesta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-soiree/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/parti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/party/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/weekend-casual/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/wochenende-casual/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fin-de-semana/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/hafta-sonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/weekend-casual/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-funciona-probador-virtual/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/weniger-retouren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/comprar-ropa-online/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/prendre-ses-mensurations/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/koerpermasse-messen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-tomarse-medidas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/prendre-ses-mensurations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/coupes-de-robes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/kleiderschnitte/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/tipos-de-vestidos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/coupes-de-robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/elbise-modelleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/fr/guides/essayage-virtuel-homme/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/probador-virtual-hombre/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/essayage-virtuel-homme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/elbise/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/dresses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/kleider/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/vestidos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/elbise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/dresses/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hemden-blusen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisas-blusas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/chemises-chemisiers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/gomlek-bluz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/shirts-blouses/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/ceket-mont/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/jackets-coats/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/jacken-maentel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/chaquetas-abrigos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/vestes-manteaux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/ceket-mont/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/jackets-coats/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/pants-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/hosen-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/pantalones-vaqueros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pantalons-jeans/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/pantolon-kot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/pants-jeans/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/etek/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/skirts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/roecke/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/faldas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/jupes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/etek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/skirts/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/kazak-triko/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/knitwear/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/pullover-strick/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/jerseis-punto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/pulls-mailles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/kazak-triko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/knitwear/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/tisort-ust/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/camisetas-tops/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/tops-t-shirts/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/tisort-ust/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/tops-tshirts/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/try-on/suits-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/anprobieren/anzuege-blazer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/probar/trajes-americanas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/essayer/costumes-blazers/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/sanal-deneme/takim-elbise-blazer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/try-on/suits-blazers/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/dugun-davetlisi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/wedding-guest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/hochzeitsgast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/invitada-boda/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/invitee-mariage/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/dugun-davetlisi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/wedding-guest/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/is-gorusmesi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/job-interview/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/vorstellungsgespraech/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/entrevista-de-trabajo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/entretien-embauche/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/is-gorusmesi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/job-interview/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/randevu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/date-night/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/date/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/cita/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/rendez-vous-amoureux/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/randevu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/date-night/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/sehir-tatili/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/city-vacation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/staedtereise/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/viaje-ciudad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/city-break-vacances-ville/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/sehir-tatili/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/city-vacation/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/business-casual/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/business-casual/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/business-casual/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/parti/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/party/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/party/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fiesta/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-soiree/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/parti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/party/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/kombinler/hafta-sonu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/outfits/weekend-casual/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/outfits/wochenende-casual/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/outfits/fin-de-semana/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/tenues/tenue-decontractee-week-end/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/kombinler/hafta-sonu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/outfits/weekend-casual/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-so-funktionierts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-funciona-probador-virtual/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/comment-fonctionne-essayage-virtuel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/sanal-kabin-nasil-calisir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-virtual-try-on-works/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/weniger-retouren/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/comprar-ropa-online/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/acheter-vetements-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/online-kiyafet-alisverisi-daha-az-iade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/shop-online-smarter/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/koerpermasse-messen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/como-tomarse-medidas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/prendre-ses-mensurations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/beden-olcusu-nasil-alinir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/how-to-measure-yourself/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/elbise-modelleri/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/kleiderschnitte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/tipos-de-vestidos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/coupes-de-robes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/elbise-modelleri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/dress-silhouettes/"/>
+  </url>
+  <url>
+    <loc>https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fashiontryon.app/de/ratgeber/virtuelle-anprobe-herren/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fashiontryon.app/es/guias/probador-virtual-hombre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fashiontryon.app/fr/guides/essayage-virtuel-homme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fashiontryon.app/tr/rehberler/erkekler-icin-sanal-kabin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fashiontryon.app/guides/mens-virtual-try-on/"/>
   </url>
   <url>
     <loc>https://fashiontryon.app/support.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://fashiontryon.app/privacy_policy.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://fashiontryon.app/terms_of_use.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.2</priority>
   </url>
 </urlset>

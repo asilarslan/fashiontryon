@@ -29,7 +29,7 @@ BRAND = "Fashion Try On"
 MIN_RATINGS = 10
 INDEXNOW_KEY = "3e7a1c9f5b2d8e4a6c0f9b1d7e3a5c28"
 TODAY = datetime.date.today().isoformat()
-LANGS = ["en", "de", "es", "fr"]
+LANGS = ["en", "de", "es", "fr", "tr", "pt", "it", "ja"]
 esc = html.escape
 
 
